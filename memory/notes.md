@@ -16,3 +16,4 @@
 - 2026-12-06: Jarvis बनाया गया। यह तभी चलता है जब Rishabh बुलाते हैं, कोई तय समय नहीं है।
 - 2026-12-06: mockstudyhub.com review रुका है। Network में साइट allow नहीं है और web-fetch पर DNS error आया। Rishabh से domain/repo पूछा है।
 - 2026-12-06: Lighthouse जाँच भी रुकी: proxy 403/502, PageSpeed API quota 429। Network allow ज़रूरी।
+- 2026-12-06: साइट अब खुलती है। Flutter web, canvaskit, main.dart.js 3.3MB, favicon 759KB, Razorpay script दो बार। Lighthouse CLI की permission नहीं मिली।

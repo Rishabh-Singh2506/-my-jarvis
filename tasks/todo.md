@@ -11,3 +11,4 @@
 
 ## पूरे हुए
 <!-- Jarvis यहाँ तारीख के साथ पूरे टास्क डालेगा -->
+- [x] 2026-12-07: mockstudyhub.com की loading speed / Lighthouse जाँच (scheduled task) → `reports/2026-12-07.md`

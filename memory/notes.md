@@ -15,3 +15,4 @@
 ## फ़ैसले
 - 2026-12-06: Jarvis बनाया गया। यह तभी चलता है जब Rishabh बुलाते हैं, कोई तय समय नहीं है।
 - 2026-12-06: mockstudyhub.com review रुका है। Network में साइट allow नहीं है और web-fetch पर DNS error आया। Rishabh से domain/repo पूछा है।
+- 2026-12-08: mockstudyhub.com अब खुलती है (Firebase Hosting)। gstatic/razorpay network में block, इसलिए Lighthouse स्कोर नहीं आया। मुख्य कमियाँ: 759KB favicon, 3.3MB main.dart.js, Razorpay दो बार + test key। www सबडोमेन नहीं चलता।

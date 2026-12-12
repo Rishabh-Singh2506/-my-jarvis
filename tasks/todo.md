@@ -11,3 +11,4 @@
 
 ## पूरे हुए
 <!-- Jarvis यहाँ तारीख के साथ पूरे टास्क डालेगा -->
+- [x] 2026-12-12: mockstudyhub.com की loading/Lighthouse जाँच (`reports/2026-12-12.md`)

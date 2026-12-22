@@ -15,3 +15,4 @@
 ## फ़ैसले
 - 2026-12-06: Jarvis बनाया गया। यह तभी चलता है जब Rishabh बुलाते हैं, कोई तय समय नहीं है।
 - 2026-12-06: mockstudyhub.com review रुका है। Network में साइट allow नहीं है और web-fetch पर DNS error आया। Rishabh से domain/repo पूछा है।
+- 2026-12-22: catalogue.mockstudyhub.com (Vercel + Supabase) पर Lighthouse चलाया। Mobile perf 81 है, बाकी सब 100। सबसे बड़ी कमी `/`→`landing.html` वाला redirect है।
